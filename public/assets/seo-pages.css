@@ -20,6 +20,26 @@ h1{font-size:clamp(3.2rem,6.3vw,6.2rem)}
 @media(max-width:760px){.shell{width:min(100% - 32px,1200px)}.nav{gap:12px}.hero{gap:24px;padding:38px 0 50px}.hero img,.product-image{max-height:420px}.section{padding:58px 0}}
 @media(max-width:480px){.shell{width:min(100% - 28px,1200px)}}
 
+/* Keep the homepage links reachable on narrow screens and inside the carousel. */
+@media (max-width: 480px) {
+  .home-header { position: relative; row-gap: 12px; }
+  .home-header .brand { line-height: 34px; }
+  .home-header .nav { flex-wrap: wrap; }
+  .home-header .language-links { position: absolute; top: 12px; right: 0; }
+}
+@media (min-width: 761px) {
+  .application-cards .application-image { grid-row: 1 / 3; }
+}
+.application-cards a.card:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: -3px;
+}
+.application-cards a.card:hover strong,
+.application-cards a.card:focus-visible strong {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
 /* Product images on the English and French homepages mirror the Chinese range. */
 .product-grid{gap:16px}
 .product-tile{display:block;padding:13px;border-radius:20px;overflow:hidden}
