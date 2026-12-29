@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>404 · 页面未找到 / Page not found / Page introuvable | OZONE</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/webp" href="/assets/brand/chunya-logo.webp" sizes="512x512">
+  <link rel="stylesheet" href="/assets/seo-pages.css?v=20260917-5">
+  <style>
+    body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+    main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 6%; align-items: center; padding: 64px 0; }
+    h1 {
+      display: grid;
+      place-items: center;
+      margin: 0;
+      min-height: clamp(360px, 35vw, 460px);
+      border-radius: 22px;
+      background: repeating-radial-gradient(circle, transparent 0 46px, #17201c14 46px 47px) var(--card);
+      font-size: clamp(8rem, 16vw, 14rem);
+      font-weight: 800;
+      letter-spacing: -.015em;
+      padding-right: .015em;
+    }
+    .home-links { list-style: none; padding: 0; margin: 0; }
+    .home-links li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 28px 0; }
+    .home-links li + li { border-top: 1px solid var(--line); }
+    .home-links strong { font-size: clamp(1.25rem, 2.5vw, 2rem); line-height: 1.2; letter-spacing: -.035em; }
+    .home-links .button { min-width: 9rem; gap: 12px; }
+    a:focus-visible, .home-links .button:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+    .footer { display: flex; flex-wrap: wrap; padding: 24px 0; font-size: .85rem; }
+    @media (max-width: 900px) {
+      main { grid-template-columns: 1fr; align-content: center; gap: 12px; padding: 28px 0; }
+      h1 { min-height: clamp(160px, 43vw, 280px); font-size: clamp(6rem, 26vw, 11rem); }
+      .home-links li { padding: 20px 0; }
+      .home-links .button { min-width: 7.5rem; padding: 0 14px; gap: 8px; font-size: .85rem; }
+    }
+    @media (max-width: 359px) {
+      .home-links strong { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="/" aria-label="OZONE 首页">OZONE</a>
+    <span class="eyebrow">纯涯 / CHUN YA</span>
+  </header>
+  <main class="shell">
+    <h1>404</h1>
+    <ul class="home-links">
+      <li>
+        <strong>页面未找到</strong>
+        <a class="button primary" href="/">返回首页 <span aria-hidden="true">→</span></a>
+      </li>
+      <li lang="en">
+        <strong>Page not found</strong>
+        <a class="button primary" href="/en/">Home <span aria-hidden="true">→</span></a>
+      </li>
+      <li lang="fr">
+        <strong>Page introuvable</strong>
+        <a class="button primary" href="/fr/">Accueil <span aria-hidden="true">→</span></a>
+      </li>
+    </ul>
+  </main>
+  <footer class="shell footer">
+    <span>© 2026 OZONE</span>
+    <a href="mailto:niceozone@163.com">niceozone@163.com</a>
+  </footer>
+</body>
+</html>

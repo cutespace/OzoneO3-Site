@@ -10,7 +10,10 @@ http.createServer((request, response) => {
   fs.readFile(file, (error, data) => {
     if (error) {
       response.statusCode = 404;
-      response.end("Not found");
+      response.setHeader("Content-Type", "text/html; charset=utf-8");
+      fs.readFile(path.join(root, "404.html"), (readError, html) => {
+        response.end(readError ? "Not found" : html);
+      });
       return;
     }
     const type = file.endsWith(".html") ? "text/html; charset=utf-8" : file.endsWith(".css") ? "text/css" : "application/octet-stream";
