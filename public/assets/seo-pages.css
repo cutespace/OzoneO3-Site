@@ -20,6 +20,20 @@ h1{font-size:clamp(3.2rem,6.3vw,6.2rem)}
 @media(max-width:760px){.shell{width:min(100% - 32px,1200px)}.nav{gap:12px}.hero{gap:24px;padding:38px 0 50px}.hero img,.product-image{max-height:420px}.section{padding:58px 0}}
 @media(max-width:480px){.shell{width:min(100% - 28px,1200px)}}
 
+/* Keep the model prominent while allowing longer application names to wrap. */
+.product-heading span {
+  display: block;
+  margin-top: .35em;
+  font-size: clamp(1.55rem, 3vw, 2.65rem);
+  line-height: 1.16;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.product-value { text-transform: none; white-space: nowrap; }
+.product-maker { margin-top: 1.75rem; font-size: .95rem; }
+.product-maker a { text-underline-offset: .18em; }
+
 /* Keep the homepage links reachable on narrow screens and inside the carousel. */
 @media (max-width: 480px) {
   .home-header { position: relative; row-gap: 12px; }
